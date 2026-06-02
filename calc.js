@@ -12,6 +12,10 @@ function sub(a,b){
     return a-b
 }
 
+function exibirResultado(resultado){
+    console.log("O resultado na função é:" +resultado)
+}
+
 console.log('$ ' + 'Terminou de carregar o módulo')
 
 module.exports = {
